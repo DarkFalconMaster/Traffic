@@ -1,0 +1,46 @@
+# 🚗 Simulador de Tráfego — Projeto Android
+
+## Como gerar o APK
+
+### 1. Instale o Android Studio
+Baixe em: https://developer.android.com/studio
+(Versão recomendada: Hedgehog 2023.1.1 ou superior)
+
+### 2. Instale o JDK 17
+Baixe em: https://adoptium.net/
+Durante a instalação do Android Studio, ele já oferece instalar automaticamente.
+
+### 3. Abra o projeto
+- Abra o Android Studio
+- Clique em **"Open"**
+- Navegue até a pasta **TrafficApp** (esta pasta)
+- Clique em **OK**
+- Aguarde o Gradle sincronizar (~2 minutos na primeira vez)
+
+### 4. Gere o APK
+- No menu superior: **Build → Build Bundle(s) / APK(s) → Build APK(s)**
+- Aguarde a compilação (~1-2 minutos)
+- Uma notificação aparecerá: clique em **"locate"** para abrir a pasta
+- O APK estará em: `app/build/outputs/apk/debug/app-debug.apk`
+
+### 5. Instale no Android
+**Via cabo USB:**
+- Conecte o celular
+- Ative "Depuração USB" nas opções de desenvolvedor
+- No Android Studio: **Run → Run 'app'**
+
+**Via arquivo:**
+- Copie o APK para o celular
+- No celular, abra o arquivo
+- Permita "instalar de fontes desconhecidas" se solicitado
+
+---
+
+## Requisitos
+- Android 5.0 (API 21) ou superior
+- Funciona em qualquer Android moderno
+
+## Sobre o app
+- Abre em modo paisagem (landscape) automaticamente
+- Tela cheia imersiva
+- Botões: + Carros, - Carros, Chuva, Noite
